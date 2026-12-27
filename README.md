@@ -9,6 +9,24 @@ A free, non-commercial Fabric mod for Hypixel SkyBlock (Minecraft 26.3). The mod
 - Recipe browser, waypoints, dungeon map and reminders
 - Themes for the scoreboard, tab list, tooltips and menus
 
+### Screenshots
+
+Item tooltip with enchants, abilities and prices:
+
+![Item tooltip](screenshots/tooltip.jpg)
+
+Ender chest and backpacks on one screen, with their value:
+
+![Ender chest and backpacks](screenshots/storage.jpg)
+
+All items the player owns:
+
+![Item list](screenshots/items.jpg)
+
+Warp map:
+
+![Warp map](screenshots/warp-map.jpg)
+
 ## Profile viewer
 
 A player types a name in game and sees that player's skills, slayers, dungeons, pets, inventory, accessories and collections.
