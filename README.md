@@ -4,10 +4,86 @@ A free, non-commercial Fabric mod for Hypixel SkyBlock (Minecraft 26.3). The mod
 
 ## What the mod does
 
-- Profit trackers for mining, fishing, slayers, farming, hunting and more
-- Prices and item values in tooltips and menus
-- Recipe browser, waypoints, dungeon map and reminders
-- Themes for the scoreboard, tab list, tooltips and menus
+An all-in-one helper for Hypixel SkyBlock. It shows prices, items and progress in the game without extra menus. Every feature can be turned on or off, and every HUD element can be moved and resized.
+
+SkyAtlas never clicks or plays for the player: every action comes from a key press or a click. Mobs are outlined only while they are in sight. Fixed places, such as waypoints, dungeon secrets and known or last seen spots, can also show through walls. The newest features are still being tested in game.
+
+### Items and tooltips
+
+- Tooltip in clear sections: stats, gemstones, enchants, abilities and prices, each shown always, with a key or never
+- Missing enchants, stars and upgrades with their cost
+- Rarity backgrounds, and small labels on slots: pet levels, enchant levels, minion tiers, drill fuel
+- Museum and accessory panels: the cheapest next step for museum XP or accessory power
+- Reforge helper
+
+### Economy
+
+- Bazaar, lowest BIN and NPC prices, daily volume, and the median price over days
+- Estimated value of upgraded items, crafting cost and profit
+- Value of a chest, a backpack, the inventory or a trade
+- Bazaar flips, craft flips and flips sold to an NPC
+- Alerts for filled and outbid Bazaar orders, auction status and a price panel for listing
+- Reward chest profit for Dungeons and Kuudra
+- Search box with history for the Bazaar, Auction House and Museum
+
+### Storage and inventory
+
+- One searchable list of everything the player owns, with values and where each item is
+- Ender chest and backpacks on one screen, with own names
+- Sack panel, item pickup log, protected items, slot locking, own command buttons and loadout keys
+
+### Recipes
+
+- Recipe browser for every item, with recipes and uses
+- Craft helper that lists what is still missing
+
+### Profit trackers
+
+Items, coins per hour, session and total for:
+
+- Farming, pests, Garden visitors, foraging, fishing, lava fishing and hunting
+- Mining: Dwarven Mines, Crystal Hollows and its Nucleus, Glacite, gravel, sand, Deep Caverns, End Stone and Obsidian
+- Slayers, Ghosts, Zealots, Ender Nodes and dragons
+- Rift, Critter Safari, Mythological Ritual, Trapper, Frozen Treasures and gifts
+- Pet XP, skill XP and collections
+
+### Skills and islands
+
+- **Garden:** plot map, pest alerts and warp key, visitor helper, Greenhouse layout and DNA solvers
+- **Mining:** commission helper, Crystal Hollows map, Fossil Excavator, Puzzler and Fetchur solvers, corpse profit
+- **Foraging:** Sweep preview, Tree Gift alerts, beacon frequency solver
+- **Fishing:** rare creature alerts, rod timer, Hotspots, trophy fish
+- **Hunting:** shard values, fusion helper, lasso bar, Honey Tree timers
+- **Critter Safari:** caught and missing critters, run modes, timers, throw preview, drop guesses
+- **Rift:** Enigma Souls, Rift Time warning, Motes prices
+
+### Combat and Dungeons
+
+- Slayer boss markers, boss bars, times and RNG Meter
+- DPS meter, ability cooldowns, Etherwarp preview
+- Dungeon map, run score, split times, Blood Room alerts, secret waypoints
+- Dungeon puzzle, terminal and device solvers
+- Party Finder as cards, with missing classes
+
+### Events
+
+- Diana: burrows and mob tracker
+- Carnival, Chocolate Factory and Hoppity egg helpers
+- Experimentation Table helper
+
+### Map, waypoints and highlights
+
+- Painted warp map
+- Own waypoints and routes, with import from other mods' codes
+- Fairy Soul waypoints and navigation to NPCs
+- Mob and block outlines in the player's own colours
+
+### Interface
+
+- Own scoreboard, tab list, health and mana bars, in several themes and frames
+- Chat tabs, merged messages, spam hiding, copying and command shortcuts
+- Reminders
+- Cosmetics for held items, armor and menus, seen only by the player
 
 ### Screenshots
 
