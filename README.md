@@ -6,7 +6,7 @@ A free, non-commercial Fabric mod for Hypixel SkyBlock (Minecraft 26.3). The mod
 
 An all-in-one helper for Hypixel SkyBlock. It shows prices, items and progress in the game without extra menus. Every feature can be turned on or off, and every HUD element can be moved and resized.
 
-SkyAtlas never clicks or plays for the player: every action comes from a key press or a click. **No ESP:** mobs are outlined only while they are in sight, never through walls. Fixed places, such as waypoints, dungeon secrets and known or last seen spots, can also show through walls. The newest features are still being tested in game.
+SkyAtlas never clicks or plays for the player: every action comes from the player's own key or click. **No ESP:** mobs are outlined only while they are in sight, never through walls. Fixed places, such as waypoints, dungeon secrets and known or last seen spots, can also show through walls. The newest features are still being tested in game.
 
 ### Items and tooltips
 
@@ -49,13 +49,32 @@ Items, coins per hour, session and total for:
 
 ### Skills and islands
 
-- **Garden:** plot map, pest alerts and warp key, visitor helper, Greenhouse layout and DNA solvers
+- **Garden:** plot map, pest alerts and warp key, visitor helper and the Greenhouse layout helper below
 - **Mining:** commission helper, Crystal Hollows map, Fossil Excavator, Puzzler and Fetchur solvers, corpse profit
 - **Foraging:** Sweep preview, Tree Gift alerts, beacon frequency solver
 - **Fishing:** rare creature alerts, rod timer, Hotspots, trophy fish
-- **Hunting:** shard values, fusion helper, lasso bar, Honey Tree timers
+- **Hunting:** shard values, the fusion helpers below, lasso bar, Honey Tree timers
 - **Critter Safari:** caught and missing critters, run modes, timers, throw preview, drop guesses
 - **Rift:** Enigma Souls, Rift Time warning, Motes prices
+
+### Greenhouse layout helper
+
+- Lists all forty mutations beside the inventory on the Garden
+- For the mutation picked, works out the layout with the most empty slots it can sprout on in a ten by ten Greenhouse
+- Shows what the layout needs, its soil, a map of it and how many sprout each cycle
+- Draws the layout on the Greenhouse itself: a box in the plant's color on each slot to plant, green for the slots that stay empty and red where the soil is wrong
+- Names the plant and soil for the slot looked at
+- DNA Sequencing solver: outlines the two strands to swap next, in the fewest moves
+
+### Fusion helpers
+
+- Panel beside the Fusion Machine with the most profitable fusions, by profit, profit per shard or price
+- What the two chosen shards make, and the best shards to fuse a chosen shard with
+- Can list only profitable fusions, or only those of shards the player has
+- "Cheapest to make": the cheapest way to a chosen shard, step by step, with the shards to buy and the cost against buying it
+- Attribute Menu panel: shards still needed, and whether fusing or buying each is cheaper
+- Hunting Box panel: what the shards are worth and which are worth selling
+- One key to repeat the previous fusion and confirm it, again and again while it is held
 
 ### Combat and Dungeons
 
