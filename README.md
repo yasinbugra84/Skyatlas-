@@ -6,7 +6,7 @@ A free, non-commercial Fabric mod for Hypixel SkyBlock (Minecraft 26.3). The mod
 
 An all-in-one helper for Hypixel SkyBlock. It shows prices, items and progress in the game without extra menus. Every feature can be turned on or off, and every HUD element can be moved and resized.
 
-SkyAtlas never clicks or plays for the player: every action comes from a key press or a click. Mobs are outlined only while they are in sight. Fixed places, such as waypoints, dungeon secrets and known or last seen spots, can also show through walls. The newest features are still being tested in game.
+SkyAtlas never clicks or plays for the player: every action comes from a key press or a click. **No ESP:** mobs are outlined only while they are in sight, never through walls. Fixed places, such as waypoints, dungeon secrets and known or last seen spots, can also show through walls. The newest features are still being tested in game.
 
 ### Items and tooltips
 
