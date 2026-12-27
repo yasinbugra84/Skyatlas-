@@ -11,17 +11,13 @@ A free, non-commercial Fabric mod for Hypixel SkyBlock (Minecraft 26.3). The mod
 
 ### Screenshots
 
-Item tooltip with enchants, abilities and prices:
-
-![Item tooltip](screenshots/tooltip.jpg)
+| Item tooltip: enchants, abilities, prices | All items the player owns |
+| --- | --- |
+| ![Item tooltip](screenshots/tooltip.jpg) | ![Item list](screenshots/items.jpg) |
 
 Ender chest and backpacks on one screen, with their value:
 
 ![Ender chest and backpacks](screenshots/storage.jpg)
-
-All items the player owns:
-
-![Item list](screenshots/items.jpg)
 
 Warp map:
 
