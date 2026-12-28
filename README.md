@@ -43,6 +43,8 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ## Items in slots
 
+![Slots](screenshots/05.jpg)
+
 - Rarity colors behind items in menus, sacks and on the hotbar.
 - **Labels:** pet level, enchant and its level on books, minion tier, attribute level, HOTM and HOTF perk levels, skill and collection levels, and overflow skill levels.
 - **Marks:** Tier Boost, Exp Share, Pet Candy in the Auction House, and drill fuel as a bar.
@@ -74,6 +76,8 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ## Auction House
 
+![Auction House](screenshots/09.jpg)
+
 - Auctions you lead or were outbid on are marked.
 - Price advice when you list an item: lowest BIN, median and the estimate with its upgrades. One button sets the same price as last time.
 - A warning when the lowest BIN is far over its median.
@@ -81,7 +85,9 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ## Museum, accessories and reforges
 
-![Panels](screenshots/10.jpg)
+![Museum](screenshots/10.jpg)
+
+![Accessories and reforges](screenshots/10b.jpg)
 
 - **Museum:** the missing donations that give XP most cheaply, and what the next milestones cost.
 - **Accessories:** the cheapest ways to more Accessory Power, up to a target you type in. Upgrades count only the material you still need, and recombobulators can be included.
@@ -111,9 +117,11 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 - **Item log:** what came in and went out, with sacks and fusions.
 - **Anvil helper:** books that can be combined are marked.
 - The mouse stays where it was between menus, and potion effects beside the inventory can be hidden.
-- A key for each loadout **(new)**.
+- A key to open the Loadouts menu, and one for each loadout in it **(new)**.
 
 ## Recipes
+
+![Recipes](screenshots/14.jpg)
 
 - **Recipe browser** for every item: recipes, uses and drops in one place, with **R** and **U** on any item. It opens from the green recipe book too.
 - **Item list** beside menus, with categories, search and bookmarks. A double click on the search box highlights the matches in the open menu.
@@ -319,6 +327,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - Command shortcuts of your own, ready ones for menus and warps, and **Tab** for the names of friends and players you messaged.
 - **Reminders** of your own (`/sa remind`), for Kat with a button to call them, and for your stash.
 - Chat size, width and height.
+- Smooth scrolling, with a bar you can drag **(new)**.
+- Keys for up to ten commands of your own **(new)**.
 - A sound for private messages **(new)**.
 
 ## Cosmetics and visuals
