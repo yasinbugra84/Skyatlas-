@@ -1,5 +1,7 @@
 # SkyAtlas
 
+![SkyAtlas](screenshots/01.png)
+
 A free, non-commercial Fabric mod for Hypixel SkyBlock (Minecraft 26.3). The mod is closed source and not released yet. This repository describes the project and its planned profile viewer. I build it with the help of Claude Code.
 
 **An all-in-one helper for Hypixel SkyBlock.** Prices, items, profit and progress are shown in the game, where you need them. Every feature can be turned on or off, and everything on the screen can be moved and resized.
