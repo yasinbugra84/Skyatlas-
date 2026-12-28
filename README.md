@@ -131,6 +131,8 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ## Profit trackers
 
+![Trackers](screenshots/15.jpg)
+
 Each tracker shows its time, coins per hour, the items with their worth, and a total. It counts the session and the whole profile, and one button switches between Instant Sell and Sell Order prices. Trackers can pause while you are AFK. Your own gear is never counted as a drop.
 
 | Area | Trackers |
@@ -146,6 +148,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 ## Garden
 
+![Garden](screenshots/16.jpg)
+
 - **Plot map** beside the inventory: every plot with its pests, and a click teleports there.
 - **Pest alerts:** the plot in big letters, a sound, borders around infested plots and a key that warps there.
 - **Pest hunting:** a beam where the vacuum's trail points, a timer for the next pest, and what each spray draws.
@@ -158,6 +162,10 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - A shopping list beside the Bazaar, with the amount filled in, and a warning when the queue is full.
 
 ## Greenhouse
+
+![Greenhouse](screenshots/18.jpg)
+
+![The layout on the Greenhouse](screenshots/18b.jpg)
 
 - Pick one of forty mutations. The layout with the most empty slots it can sprout on is worked out for you.
 - See the plants and soil it needs, a map of the layout, and how many sprout each cycle.
@@ -195,6 +203,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 ## Foraging
 
+![Foraging](screenshots/23.jpg)
+
 - **Sweep preview:** the logs your next hit takes.
 - Tree progress on the screen, and a timber alert with a sound.
 - The beacon tuning solver, with clicks on matched buttons held back.
@@ -218,6 +228,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Trapper (new):** the animal and its place marked, a key to accept, and an alert when the next task is ready.
 
 ## Critter Safari
+
+![Safari](screenshots/26.jpg)
 
 - **One box** with the caught and missing critters of each biome, three run modes, biome times, objectives and a history of runs with averages and bests. A biome says when it is done.
 - **Critters** in sight in their own colors, how many capsules one has escaped, and a preview of your throw with where it lands.
@@ -371,9 +383,11 @@ Only you see these.
 
 A player types a name in game and sees that player's skills, slayers, dungeons, pets, inventory, accessories and collections.
 
+![Profile viewer](screenshots/40.jpg)
+
 | Part | State |
 | --- | --- |
-| Viewer screen in the mod | Built, only in my private build, not yet tried with real data |
+| Viewer screen in the mod | Built and working with real data, only in my private build |
 | Server that keeps the API key | Written and tested locally, not online yet |
 | Use of the SkyCrypt API | Planned, waiting for a key |
 
