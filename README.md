@@ -16,10 +16,14 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ## Settings and themes
 
+![Settings](screenshots/02.jpg)
+
 - Over 500 switches on one screen, sorted into sections. Search in everything or only in the open section.
 - "Modified" shows what you changed. One button resets a setting, a section or all of them.
 - Every highlight, waypoint and warning has its own switch and, where it is drawn, its own color.
 - **Screen editor** (`/sa gui`): drag, resize and snap every box to an edge, keep a layout for each island, and hide all but the boxes you choose with one key.
+
+![Themes](screenshots/03.jpg)
 
 - **Themes** for menus, tooltips and the screen: four dragon frames, a classic one and one without a frame, or your own colors and opacity. Dragon frames can move, with flames, sparks and light.
 - Share a theme with `/sa theme export` and `/sa theme import`.
@@ -306,6 +310,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Bars:** health, mana, XP and air. Hearts, armor and food can be hidden, and health and mana taken out of the action bar.
 
 ## Chat
+
+![Chat](screenshots/38.jpg)
 
 - **Tabs:** All, Party, Guild, Private, Co-op and System. They can switch the channel too.
 - Repeated messages are merged, and spam such as sack, stash and catch lines can be hidden or shortened.
